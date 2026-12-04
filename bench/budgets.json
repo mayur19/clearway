@@ -1,0 +1,18 @@
+{
+  "machine": "4 cores, 16 GB RAM, no GPU, Linux",
+  "rule": "A budget is met only when measured on the stated scale on a 4-core machine with correct results (the scorer or checker must pass on the same run). Anything else is reported as NOT ELIGIBLE.",
+  "budgets": [
+    {"id": "B01", "name": "full clash check, full profile rev 0", "limit": 10, "unit": "s", "direction": "max", "scale": "full", "task": "CW-501"},
+    {"id": "B02", "name": "re-check after one revision, full profile", "limit": 3, "unit": "s", "direction": "max", "scale": "full", "task": "CW-705"},
+    {"id": "B03", "name": "peak memory during full check", "limit": 6144, "unit": "MiB", "direction": "max", "scale": "full", "task": "CW-802"},
+    {"id": "B04", "name": "BVH build, full profile", "limit": 4, "unit": "s", "direction": "max", "scale": "full", "task": "CW-401"},
+    {"id": "B05", "name": "exchange file import, full profile", "limit": 90, "unit": "s", "direction": "max", "scale": "full", "task": "CW-201"},
+    {"id": "B06", "name": "exchange file export, full profile", "limit": 60, "unit": "s", "direction": "max", "scale": "full", "task": "CW-202"},
+    {"id": "B07", "name": "tracking over 10 revisions, on top of checks", "limit": 10, "unit": "s", "direction": "max", "scale": "full", "task": "CW-701"},
+    {"id": "B08", "name": "generate and encode full model", "limit": 0.9, "unit": "s", "direction": "max", "scale": "full", "task": "CW-1203"},
+    {"id": "B09", "name": "mesh file decode throughput", "limit": 1500, "unit": "MB/s", "direction": "min", "scale": "medium", "task": "CW-108"},
+    {"id": "B10", "name": "viewer frame, clash neighbourhood (CPU render)", "limit": 40, "unit": "ms", "direction": "max", "scale": "full", "task": "CW-905"},
+    {"id": "B11", "name": "viewer time to first clash view", "limit": 2000, "unit": "ms", "direction": "max", "scale": "full", "task": "CW-908"},
+    {"id": "B12", "name": "full clash check, medium profile", "limit": 0.4, "unit": "s", "direction": "max", "scale": "medium", "task": "CW-501"}
+  ]
+}

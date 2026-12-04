@@ -1,0 +1,7 @@
+build/
+out/
+web/dist/
+web/node_modules/
+*.cwm
+*.ifc
+.DS_Store
